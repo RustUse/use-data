@@ -1,0 +1,45 @@
+[workspace]
+members = [
+    "crates/use-data",
+    "crates/use-json",
+    "crates/use-toml",
+    "crates/use-yaml",
+    "crates/use-csv",
+    "crates/use-xml",
+]
+resolver = "2"
+
+[workspace.package]
+authors = ["RustUse Contributors"]
+edition = "2024"
+homepage = "https://rustuse.org"
+license = "MIT OR Apache-2.0"
+documentation = "https://rustuse.org"
+publish = false
+readme = "README.md"
+repository = "https://github.com/RustUse/use-data"
+rust-version = "1.95.0"
+version = "0.1.0"
+
+[workspace.dependencies]
+use-csv = { version = "0.1.0", path = "crates/use-csv" }
+use-data = { version = "0.1.0", path = "crates/use-data" }
+use-json = { version = "0.1.0", path = "crates/use-json" }
+use-toml = { version = "0.1.0", path = "crates/use-toml" }
+use-xml = { version = "0.1.0", path = "crates/use-xml" }
+use-yaml = { version = "0.1.0", path = "crates/use-yaml" }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.metadata.rustuse.release]
+publish = false
+versioning = "lockstep-0.x"
+first-publish-candidates = [
+    "use-json",
+    "use-toml",
+    "use-yaml",
+    "use-csv",
+    "use-xml",
+    "use-data",
+]
