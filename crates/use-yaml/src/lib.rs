@@ -145,8 +145,8 @@ pub fn split_yaml_key_value(line: &str) -> Option<(String, String)> {
 
                 let value = content[index + 1..].trim().to_string();
                 return Some((key.to_string(), value));
-            }
-            _ => {}
+            },
+            _ => {},
         }
     }
 
@@ -204,7 +204,7 @@ fn strip_yaml_comment(line: &str) -> &str {
             '\'' => in_single = true,
             '"' => in_double = true,
             '#' => return &line[..index],
-            _ => {}
+            _ => {},
         }
     }
 

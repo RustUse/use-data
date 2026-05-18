@@ -70,7 +70,7 @@ pub fn detect_delimiter(input: &str) -> Option<char> {
         match best {
             Some((_, best_consistent, best_matches, best_columns))
                 if (score.1, score.2, score.3) <= (best_consistent, best_matches, best_columns) => {
-            }
+            },
             _ => best = Some(score),
         }
     }

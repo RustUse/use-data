@@ -178,7 +178,7 @@ pub fn unquote_json_string(input: &str) -> Option<String> {
 
                 let value = u32::from_str_radix(&hex, 16).ok()?;
                 output.push(char::from_u32(value)?);
-            }
+            },
             _ => return None,
         }
     }
@@ -201,7 +201,7 @@ pub fn escape_json_string(input: &str) -> String {
             '\t' => escaped.push_str("\\t"),
             ch if ch.is_control() => {
                 escaped.push_str(&format!("\\u{:04X}", ch as u32));
-            }
+            },
             _ => escaped.push(ch),
         }
     }

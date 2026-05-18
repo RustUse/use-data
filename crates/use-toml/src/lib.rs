@@ -127,8 +127,8 @@ pub fn split_toml_key_value(line: &str) -> Option<(String, String)> {
                     return None;
                 }
                 return Some((key.to_string(), value.to_string()));
-            }
-            _ => {}
+            },
+            _ => {},
         }
     }
 
@@ -191,7 +191,7 @@ fn strip_toml_comment(line: &str) -> &str {
             '\'' => in_single = true,
             '"' => in_double = true,
             '#' => return &line[..index],
-            _ => {}
+            _ => {},
         }
     }
 
@@ -244,7 +244,7 @@ fn unquote_toml_basic(input: &str) -> Option<String> {
                 }
                 let value = u32::from_str_radix(&hex, 16).ok()?;
                 output.push(char::from_u32(value)?);
-            }
+            },
             _ => return None,
         }
     }

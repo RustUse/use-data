@@ -1,3 +1,10 @@
+#[cfg(any(
+    feature = "json",
+    feature = "toml",
+    feature = "yaml",
+    feature = "csv",
+    feature = "xml"
+))]
 use use_data as facade;
 
 #[test]

@@ -1,7 +1,6 @@
 use use_json::{
-    compact_json_basic, detect_json_kind, escape_json_string, looks_like_json,
+    JsonKind, compact_json_basic, detect_json_kind, escape_json_string, looks_like_json,
     looks_like_json_array, looks_like_json_object, quote_json_string, unquote_json_string,
-    JsonKind,
 };
 
 #[test]
