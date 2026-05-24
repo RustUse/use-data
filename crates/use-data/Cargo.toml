@@ -27,11 +27,11 @@ xml = ["dep:use-xml"]
 full = ["json", "toml", "yaml", "csv", "xml"]
 
 [dependencies]
-use-csv = { version = "0.1.0", path = "../use-csv", optional = true }
-use-json = { version = "0.1.0", path = "../use-json", optional = true }
-use-toml = { version = "0.1.0", path = "../use-toml", optional = true }
-use-xml = { version = "0.1.0", path = "../use-xml", optional = true }
-use-yaml = { version = "0.1.0", path = "../use-yaml", optional = true }
+use-csv = { version = "0.1.1", path = "../use-csv", optional = true }
+use-json = { version = "0.1.1", path = "../use-json", optional = true }
+use-toml = { version = "0.1.1", path = "../use-toml", optional = true }
+use-xml = { version = "0.1.1", path = "../use-xml", optional = true }
+use-yaml = { version = "0.1.1", path = "../use-yaml", optional = true }
 
 [lints]
 workspace = true
