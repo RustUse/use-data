@@ -19,15 +19,15 @@ publish = false
 readme = "README.md"
 repository = "https://github.com/RustUse/use-data"
 rust-version = "1.95.0"
-version = "0.1.0"
+version = "0.1.1"
 
 [workspace.dependencies]
-use-csv = { version = "0.1.0", path = "crates/use-csv" }
-use-data = { version = "0.1.0", path = "crates/use-data" }
-use-json = { version = "0.1.0", path = "crates/use-json" }
-use-toml = { version = "0.1.0", path = "crates/use-toml" }
-use-xml = { version = "0.1.0", path = "crates/use-xml" }
-use-yaml = { version = "0.1.0", path = "crates/use-yaml" }
+use-csv = { version = "0.1.1", path = "crates/use-csv" }
+use-data = { version = "0.1.1", path = "crates/use-data" }
+use-json = { version = "0.1.1", path = "crates/use-json" }
+use-toml = { version = "0.1.1", path = "crates/use-toml" }
+use-xml = { version = "0.1.1", path = "crates/use-xml" }
+use-yaml = { version = "0.1.1", path = "crates/use-yaml" }
 
 [workspace.lints.rust]
 unsafe_code = "forbid"
